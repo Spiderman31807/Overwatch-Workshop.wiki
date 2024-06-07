@@ -51,15 +51,15 @@
 * [Volskaya Industries](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Volskaya-Industries)
 
 ### Capture the Flag
-* [​Ayutthaya](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Ayutthaya)
-* [​Ilios Ruins](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Ilios-Ruins)
-* [​Lijiang Garden](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Lijiang-Garden)
-* [​Nepal Village](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Nepal-Village)
-* [​Oasis University](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Oasis-University)
+* ​Ayutthaya
+* ​Ilios Ruins
+* ​Lijiang Garden
+* ​Nepal Village
+* ​Oasis University
 
 ### Elimination
-* [​Ayutthaya](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Ayutthaya)
-* [​Black Forest](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Black-Forest)
-* [​Castillo](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Castillo)
-* [​Ecopoint: Antarctica](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Ecopoint-Antarctica)
-* [​Nercopolis](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Nercopolis)
+* ​Ayutthaya
+* ​Black Forest
+* ​Castillo
+* ​Ecopoint: Antarctica
+* ​Nercopolis
