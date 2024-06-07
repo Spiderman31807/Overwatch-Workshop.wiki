@@ -1,13 +1,13 @@
 # Navmesh's
 
 ### Control
-* [​Antarctic Peninsula](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Antarctic-Peninsula)
-* [​Busan](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Busan)
-* [​Ilios](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Ilios)
+* ​Antarctic Peninsula
+* Busan
+* Ilios
 * [​Lijiang Tower](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Lijiang-Tower)
 * [​Nepal](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Nepal)
 * [​Oasis](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Oasis)
-* [​Samoa](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Samoa)
+* ​Samoa]
 
 ### Escort
 * [​Circuit Royal](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Circuit-Royal)
