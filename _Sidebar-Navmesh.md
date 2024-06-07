@@ -10,14 +10,14 @@
 * ​Samoa]
 
 ### Escort
-* [​Circuit Royal](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Circuit-Royal)
-* [​Dorado](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Dorado)
-* [​Havana](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Havana)
+* ​Circuit Royal
+* [​Dorado](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Dorado#Escort)
+* [​Havana](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Havana#Escort)
 * [​Junkertown](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Junkertown)
 * [​Rialto](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Rialto)
-* [​Route 66](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Route-66)
-* [​Shambali Monastery](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Shambali-Monastery)
-* [​Watchpoint: Gibraltar](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Watchpoint-Gibraltar)
+* [​Route 66](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Route-66#Escort)
+* ​Shambali Monastery
+* ​Watchpoint: Gibraltar
 
 ### Flashpoint
 * [​New Junk City](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​New-Junk-City)
