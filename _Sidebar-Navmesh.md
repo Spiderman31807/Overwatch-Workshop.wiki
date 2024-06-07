@@ -4,9 +4,9 @@
 * ​Antarctic Peninsula
 * Busan
 * Ilios
-* [​Lijiang Tower](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Lijiang-Tower)
-* [​Nepal](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Nepal)
-* [​Oasis](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Oasis)
+* [​Lijiang Tower](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Lijiang-Tower#Control)
+* [​Nepal](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Nepal#Control)
+* [​Oasis](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Oasis#Control)
 * ​Samoa]
 
 ### Escort
@@ -24,13 +24,13 @@
 * [​Suravasa](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Suravasa)
 
 ### Hybrid
-* [​Blizzard World](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Blizzard-World)
-* [​Eichenwalde](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Eichenwalde)
-* [​Hollywood](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Hollywood)
-* [​King's Row](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Kings-Row)
-* [​Midtown](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Midtown)
-* [​Numbani](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Numbani)
-* [​Paraíso](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Paraíso)
+* [​Blizzard World](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Blizzard-World#Hybrid)
+* [​Eichenwalde](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Eichenwalde#Hybrid)
+* [​Hollywood](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Hollywood#Hybrid)
+* [​King's Row](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Kings-Row#Hybrid)
+* ​Midtown
+* ​Numbani
+* ​Paraíso
 
 ### Push
 * [​Colosseo](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Colosseo)
