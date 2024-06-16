@@ -10,7 +10,7 @@
 * ​Samoa]
 
 ### Escort
-* ​Circuit Royal
+* [​Circuit Royal](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-​Circuit-Royal)
 * [​Dorado](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Dorado#Escort)
 * [​Havana](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Havana#Escort)
 * [​Junkertown](https://github.com/Spiderman31807/Overwatch-Workshop/wiki/Navmesh-‐-Junkertown)
